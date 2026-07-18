@@ -22,6 +22,8 @@ For a small class, a phone-friendly website is easier to share and maintain:
 
 ## Quick start
 
+Requires **Node.js 20.11+** (Node 22 LTS also works). Check with `node -v`.
+
 ```bash
 npm install
 npm run dev
